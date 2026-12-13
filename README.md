@@ -1,2 +1,57 @@
-# square-remainder-forms
-Factoring-relevant explicit square atoms reduced to small values of high-dimensional indefinite quadratic forms.
+# Square-Remainder Quadratic Forms
+
+Square-remainder quadratic forms reduce explicit-square relation generation to a single quantitative problem: finding small smooth nonzero values of a high-dimensional indefinite integral quadratic form.
+
+## Exact reduction
+
+Let `f` be monic of degree `n`, let `alpha` be a root, and choose a coefficient vector `beta`. Consider
+
+```text
+z_beta = alpha beta(alpha)^2.
+```
+
+If `R_beta` is the canonical remainder of `x beta(x)^2` modulo `f`, then the integer relation value at a modular root `m` is
+
+```text
+L(beta) = R_beta(m).
+```
+
+Because squaring is homogeneous quadratic and remainder reduction is linear, this is exactly
+
+```text
+L(beta)= beta^T M_{f,m} beta,
+```
+
+with no linear or constant term.
+
+## Why this is important
+
+Algebraic squareness and square-root extraction are solved by construction. The entire remaining relation-generation problem becomes quantitative:
+
+> find many nonzero integer vectors beta for which `|beta^T M beta|` is small and smooth.
+
+This is a genuine change of representation, not merely parameter tuning.
+
+## Finite observations
+
+Small-dimensional experiments show that higher degree can break rigid sign patterns seen in cubic toy cases. Primitive lattice reduction can generate many small nonzero values, and exact mixed congruences appear in small synthetic examples. Dense relation supply remains the bottleneck at larger toy sizes.
+
+## Critical distinction
+
+The mechanism does not show that such small smooth values exist at the density required for a subexponential factoring algorithm. Distribution, lattice rank, and smoothness probability are unresolved.
+
+## Open problems
+
+- Prove small-value theorems for these structured indefinite forms.
+- Exploit the special matrix `M_{f,m}` rather than treating it as generic.
+- Combine lattice reduction with smoothness-aware generation.
+- Understand higher-degree scaling and matrix density requirements.
+- Determine whether algebraic structure produces correlations unavailable to random quadratic forms.
+
+## Scope
+
+This repository is a mathematical reduction and research program. It does not implement or claim a cryptographic break.
+
+## Keywords
+
+number theory, integer factorization, number field sieve, algebraic number theory, lattice methods, quadratic forms

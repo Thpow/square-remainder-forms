@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this research note, please cite it.
+title: Square-Remainder Quadratic Forms
+type: software
+authors:
+  - family-names: Powell
+    given-names: Thomas
+license: MIT

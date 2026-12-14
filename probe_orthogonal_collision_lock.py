@@ -124,6 +124,6 @@ def probe(bits=56, n=27, dimension=8, seed=999, trials=500):
 
 if __name__ == "__main__":
     result = probe()
-    path = Path(__file__).resolve().parents[1] / "evidence" / "orthogonal-collision-lock.json"
+    path = Path(__file__).resolve().parent / "orthogonal-collision-lock.json"
     path.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     print(json.dumps(result, indent=2, sort_keys=True))

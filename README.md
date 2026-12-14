@@ -40,6 +40,10 @@ Small-dimensional experiments show that higher degree can break rigid sign patte
 
 The mechanism does not show that such small smooth values exist at the density required for a subexponential factoring algorithm. Distribution, lattice rank, and smoothness probability are unresolved.
 
+## Orthogonal exact collisions
+
+Rational orthogonal transformations construct exact equal-value collisions without birthday search, but a spinor/root-locking obstruction prevents them from yielding CRT-mixed congruences under regular reduction. See [orthogonal-collision-lock.md](orthogonal-collision-lock.md), `probe_orthogonal_collision_lock.py`, and `orthogonal-collision-lock.json`. This is a sharp boundary: useful collision research must use near-collisions, controlled bad reduction, or another mechanism that leaves a single regular orthogonal orbit.
+
 ## Open problems
 
 - Prove small-value theorems for these structured indefinite forms.

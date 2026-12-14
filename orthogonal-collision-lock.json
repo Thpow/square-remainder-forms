@@ -1,0 +1,21 @@
+{
+  "N": "24245818980019051",
+  "counts": {
+    "mixed_hit": 0,
+    "opposite_root": 170,
+    "same_root": 330,
+    "skipped": 0,
+    "trivial": 0
+  },
+  "degree": 27,
+  "factor_p": "155710183",
+  "factor_q": "155711197",
+  "input_bits": 56,
+  "k": 1,
+  "m": 4,
+  "mixed_examples": [],
+  "square_ratio_count": 500,
+  "support_dimension": 8,
+  "tested_exact_reflection_collisions": 500,
+  "trials": 500
+}
